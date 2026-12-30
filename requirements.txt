@@ -1,0 +1,7 @@
+# Everything the AI Full Course uses. Install it once: run cell s1a in the Module 0 notebook,
+# or in a terminal in this folder:  python -m pip install -r requirements.txt
+ollama>=0.6
+ipykernel
+matplotlib
+pymupdf>=1.26,<2
+gradio
